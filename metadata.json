@@ -1,0 +1,8 @@
+{
+  "name": "LifePulse - Smart Emergency Blood Donation & SOS Alert System",
+  "description": "A district-based emergency blood donation app with smart filtering, donor recovery tracking, credit system, ghost mode, multilingual support, and theme switching.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
